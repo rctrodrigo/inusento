@@ -4,6 +4,8 @@ import com.ravenrodrigo.inusento_api.service.implementation.ExternalIntegrationI
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 /**
  * @author Raven Rodrigo
  * @project inusento-api
@@ -25,7 +27,7 @@ public class ExternalIntegrationController {
      * @return users
      */
     @GetMapping("/fetch-external")
-    public String getExternal() {
+    public List<String> getExternal() {
         return externalIntegration.fetchExternal();
     }
 }
